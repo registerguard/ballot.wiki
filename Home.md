@@ -1,4 +1,6 @@
-### The [ASCII format map](http://www.lanecounty.org/Departments/CAO/Operations/CountyClerk/elections/Documents/ESS_ASCII_layout.txt) as it appeared for the May 17, 2016 Primary
+### The [ASCII format map](http://www.lanecounty.org/Departments/CAO/Operations/CountyClerk/elections/Documents/ESS_ASCII_layout.txt) as it appeared for May 17, 2016 Primary
+
+To translate the Position ranges below to Python, keep the righthand one, decrement the lefthand one by one. i.e., `134 - 158` = `[133:158]`
 
 ```txt
 The ruler is for your convenience and will not be included in the actual results text file.
