@@ -1,0 +1,1 @@
+This was helpful: [Converting shapefiles to geojson](https://gist.github.com/YKCzoli/b7f5ff0e0f641faba0f47fa5d16c4d8d)
