@@ -1,0 +1,1 @@
+How to do a data merge/join on a `property` field name: [Adding Properties to GeoJSON File](http://gis.stackexchange.com/questions/109315/adding-properties-to-geojson-file).
